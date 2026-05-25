@@ -1,0 +1,56 @@
+[
+  {
+    "course_name": "디지털공학",
+    "year": "2026",
+    "semester": "1",
+    "grade": "A0"
+  },
+  {
+    "course_name": "오픈소스소프트웨어실습",
+    "year": "2026",
+    "semester": "1",
+    "grade": "A+"
+  },
+  {
+    "course_name": "객체지향프로그래밍",
+    "year": "2026",
+    "semester": "1",
+    "grade": "A+"
+  },
+  {
+    "course_name": "AI수학",
+    "year": "2026",
+    "semester": "2",
+    "grade": "B+"
+  },
+  {
+    "course_name": "진로탐색및설계",
+    "year": "2026",
+    "semester": "1",
+    "grade": "P"
+  },
+  {
+    "course_name": "생활일본어회화",
+    "year": "2026",
+    "semester": "2",
+    "grade": "A0"
+  },
+  {
+    "course_name": "스마트사회와인공지능",
+    "year": "2026",
+    "semester": "1",
+    "grade": "A+"
+  },
+  {
+    "course_name": "Operating System",
+    "year": "2025",
+    "semester": "1",
+    "grade": "A+"
+  },
+  {
+    "course_name": "인간로봇상호작용",
+    "year": "2026",
+    "semester": "2",
+    "grade": "A+"
+  }
+]
